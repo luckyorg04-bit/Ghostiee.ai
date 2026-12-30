@@ -1,0 +1,32 @@
+name: Android Debug APK
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'ghostiee-android/**'
+      - '.github/workflows/android-debug.yml'
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: ghostiee-android
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: ghostiee-android/package-lock.json
+      - name: Install dependencies
+        run: npm install
+      - name: Generate Android project
+        run: npx expo prebuild --platform android --clean
+      - name: Build debug APK
+        run: cd android && chmod +x gradlew && ./gradlew assembleDebug
+      - name: Upload APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: ghostiee-debug-apk
+          path: ghostiee-android/android/app/build/outputs/apk/debug/app-debug.apk
+          retention-days: 14
