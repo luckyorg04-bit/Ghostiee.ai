@@ -2,16 +2,14 @@
   "expo": {
     "name": "Ghostiee",
     "slug": "ghostiee",
-    "version": "1.1.0",
+    "version": "1.2.0",
     "orientation": "portrait",
     "userInterfaceStyle": "dark",
     "newArchEnabled": true,
     "android": {
       "package": "net.ghostiee.app",
-      "versionCode": 2,
-      "permissions": [
-        "RECORD_AUDIO"
-      ]
+      "versionCode": 3,
+      "permissions": ["RECORD_AUDIO"]
     },
     "plugins": [
       "expo-document-picker",
@@ -23,7 +21,7 @@
       ]
     ],
     "extra": {
-      "apiIntegration": "Connect providers later through the secure backend; never store API keys in the app."
+      "apiIntegration": "Set EXPO_PUBLIC_API_BASE_URL at build time. Keep all AI provider credentials on the server."
     }
   }
 }
