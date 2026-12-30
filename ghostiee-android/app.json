@@ -6,9 +6,24 @@
     "orientation": "portrait",
     "userInterfaceStyle": "dark",
     "newArchEnabled": true,
-    "android": {"package":"net.ghostiee.app", "versionCode":2, "adaptiveIcon":{"foregroundImage":"./assets/adaptive-icon.png","backgroundColor":"#090914"}, "permissions":["RECORD_AUDIO"]},
-    "plugins":["expo-document-picker",["expo-image-picker",{"photosPermission":"Allow Ghostiee to select images for your chats."}]],
-    "splash":{"image":"./assets/splash.png","resizeMode":"contain","backgroundColor":"#090914"},
-    "extra":{"apiIntegration":"Connect providers later through the secure backend; never store API keys in the app."}
+    "android": {
+      "package": "net.ghostiee.app",
+      "versionCode": 2,
+      "permissions": [
+        "RECORD_AUDIO"
+      ]
+    },
+    "plugins": [
+      "expo-document-picker",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Allow Ghostiee to select images for your chats."
+        }
+      ]
+    ],
+    "extra": {
+      "apiIntegration": "Connect providers later through the secure backend; never store API keys in the app."
+    }
   }
 }
