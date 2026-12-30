@@ -6,6 +6,10 @@ on:
       - 'ghostiee-android/**'
       - '.github/workflows/android-debug.yml'
 
+concurrency:
+  group: ghostiee-android-${{ github.run_id }}
+  cancel-in-progress: false
+
 permissions:
   contents: read
 
