@@ -1,4 +1,4 @@
-name: Ghostiee Android Debug APK
+name: Ghostiee Android Debug APK (Ubuntu 22.04)
 
 on:
   workflow_dispatch:
@@ -18,7 +18,7 @@ permissions:
 jobs:
   build:
     name: Validate and build Android APK
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-22.04
     timeout-minutes: 60
     defaults:
       run:
