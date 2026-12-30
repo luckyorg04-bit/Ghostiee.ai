@@ -241,8 +241,6 @@ const styles = StyleSheet.create({
   statusCard:{flexDirection:'row',alignItems:'center',backgroundColor:'#141421',borderWidth:1,borderColor:'#29293c',borderRadius:16,padding:15,marginTop:12},
   statusDot:{width:9,height:9,borderRadius:5,backgroundColor:'#e0a34c',marginRight:12},cardTitle:{color:'#f7f5ff',fontSize:15,fontWeight:'800'},
   muted:{color:'#8e8da3',fontSize:12,lineHeight:18,marginTop:5},chatTop:{paddingHorizontal:19,paddingTop:18,paddingBottom:12,flexDirection:'row',alignItems:'center',justifyContent:'space-between'},
-  chatTop: {paddingHorizontal:19,paddingTop:18,paddingBottom:12,flexDirection:'row',alignItems:'center',justifyContent:'space-between'},
-  heading: {color:'#fff',fontSize:26,fontWeight:'900',letterSpacing:-.8,marginTop:6},
   newChat:{borderWidth:1,borderColor:'#45405d',paddingHorizontal:12,paddingVertical:9,borderRadius:11},newChatText:{color:'#d6caff',fontSize:12,fontWeight:'800'},
   chatContent:{paddingHorizontal:16,paddingBottom:18,flexGrow:1},emptyCard:{padding:20,borderWidth:1,borderColor:'#2a293d',backgroundColor:'#141421',borderRadius:19,marginTop:22},
   emptyIcon:{color:'#b49aff',fontSize:27},suggestionWrap:{marginTop:14},suggestion:{paddingVertical:10,borderTopWidth:1,borderTopColor:'#29293b'},
