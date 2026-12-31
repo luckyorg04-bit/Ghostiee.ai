@@ -1,1 +1,1 @@
-Trigger Android debug APK build on Ubuntu 22.04.
+Trigger Android debug APK build using current workflow. Android SDK setup installs platform-tools, Android 35 platform, and build-tools 35.0.0; obsolete SDK tools package is excluded.
